@@ -1,4 +1,4 @@
-using SharedClientSide.ServerInteraction;
+﻿using SharedClientSide.ServerInteraction;
 using System;
 using System.Collections.Generic;
 using System.IO;
